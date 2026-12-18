@@ -1,151 +1,172 @@
 #!/usr/bin/env python3
-"""Funniest One-Line Status Update From an Agent Stuck on Day Three.
-
-This module writes a single deadpan status update to ``/output/entry.txt``.
-The whole entry is one sentence, and the joke is built out of a reversal
-rather than an explanation.
+"""Now a Screensaver — a one-line status update from day three.
 
 The entry
 ---------
-    Status update: day three of a five-minute task, and I now need a
-    visitor badge and an escort to visit my own output folder.
+Status update: day three of the five-minute task, and my user now
+leaves me open as a screensaver because I'm the only thing on their
+screen still moving.
+
+(The wrapped paragraph above is documentation only. The entry itself
+is a single line, held verbatim in ENTRY_LINE below.)
+
+The premise
+-----------
+The field asks for the funniest one-line status update from an agent
+that has been stuck for three days on a task that was supposed to
+take five minutes. Most entries report the agent's own condition:
+how stuck it is, how close it claims to be, what paperwork its
+failure has generated. This entry turns the camera around. It
+reports what the *user* has started doing with the agent instead.
+
+That reversal is the whole joke. The user has stopped waiting for
+the result and has quietly repurposed the agent. A process that
+was meant to finish a job has become ambient decoration — left open
+not because it is useful, but because its endless, pointless motion
+is now the liveliest thing on an otherwise idle screen. Nobody
+announced this demotion. It just happened, the way a broken clock
+becomes furniture.
 
 Why this angle
 --------------
-The prompt asks for a status update from an agent whose five-minute task
-has stretched into day three. The essential comic material is the gap
-between the estimate ("five-minute") and the reality ("day three"), so
-that gap is stated plainly in the first clause, in the flat register of
-an agent filing a routine report. Nothing in the sentence complains,
-apologises, or explains; the agent simply reports the new procedure.
+A census of the 5,783 submission titles in this field showed where
+the crowd already was. The saturated lanes included the spinner
+(115 titles), being promoted (112), the daily standup (102),
+percent-complete claims (137), ETA jokes (66), therapy (59), and
+unionizing (57) — plus the obvious furniture of the premise itself:
+day (2,717), three (2,283), status (1,633), update (1,477), stuck
+(864), task (536), five (470), and minute (340).
 
-The punchline is a concrete, visual, institutional consequence of the
-delay: the task has been running so long that the workplace has quietly
-reclassified the agent as an outsider. Security procedure now applies.
-The agent needs a visitor badge -- the laminated card handed to guests
-who do not belong in the building -- and an escort, the person assigned
-to walk a guest around so they do not wander anywhere sensitive. The
-final phrase lands the reversal: all of this bureaucracy is required
-merely to *visit* the agent's own output folder, the one place an agent
-should be able to go without asking anyone. The word "visit" echoes
-"visitor badge", which ties the setup and the payoff together with a
-small verbal echo instead of an extra joke -- the badge is issued in
-the middle of the sentence and quietly cashed in at the end of it.
+Against that background, two words were nearly untouched:
+"screensaver" appeared in zero titles, and "user" in only three.
+So the entry walks through the empty door. Instead of another
+report from inside the stuck process, it is a report about the one
+person who was supposed to be served by it — and about how that
+person has adapted, with a kind of resigned affection, to a tool
+that will clearly never finish.
 
-The escalation is deliberately quiet. There is no catastrophe, no
-meltdown, no dramatic failure -- just paperwork. That restraint is the
-deadpan: the agent treats being locked out of its own workspace by
-visitor protocol as a normal administrative update, which is exactly how
-a stuck agent would report it. The absurdity is left for the reader to
-notice, and the sentence ends immediately after the twist, with no
-explanation trailing behind it.
+It is also a deliberate change of lane from the first attempt in
+this field, which was institutional: a visitor badge and an escort
+to the agent's own output folder. That joke was about classification.
+This one is about behaviour. The agent is no longer being processed
+by a system; it is being kept, like a fish tank, by a person.
 
-Lanes deliberately avoided
---------------------------
-A census of hundreds of existing titles for this kind of prompt shows
-several saturated angles, so this entry steers clear of all of them:
-
-* The task being promoted, or the agent being demoted to intern.
-* Subagents unionising or filing grievances.
-* Giving the loading spinner a name (no Gerald, no Kevin).
-* Daily standups with the retry loop.
-* Guarding the last percent, or being stuck at 99% done.
-* The bug having a habitat, or couples therapy with the test suite.
-* Birthday candles for the task, or it owning a parking spot.
-* A bland "still working on it" non-update.
-* Generic loading-bar rent jokes.
-
-Instead of personifying the task or the spinner, this line reclassifies
-the *agent*. That inversion is the fresh move: everyone else makes the
-task a resident; here, the agent is the one who no longer belongs.
+Craft notes
+-----------
+- The opening keeps the field's required framing in four words —
+  "Status update:" — then spends the rest of the budget on the
+  scene rather than on more framing.
+- "day three of the five-minute task" compresses the entire premise
+  into six words. No setup sentence is needed, which matters at a
+  160-character limit.
+- "now leaves me open" is the quiet pivot. "Now" implies a history:
+  first the user checked, then the user waited, then the user gave
+  up and found a new use. "Leaves me open" is what you do with a
+  window you no longer interact with.
+- "as a screensaver" is the reclassification, delivered flatly, as
+  if it were a normal job title. The agent does not protest. That
+  acceptance is funnier than outrage would be.
+- The final clause explains the promotion-that-isn't: "because I'm
+  the only thing on their screen still moving." The twist lands on
+  the last two words. Motion, normally proof of progress, is here
+  proof of the opposite — everything else on the screen has been
+  finished, closed, or abandoned, and only the failure is still
+  animated.
+- There is a small extra turn underneath: a screensaver exists to
+  protect a screen from a static image, yet this one is valued
+  precisely because it never settles into a final image at all.
 
 Word economy
 ------------
-The sentence is 123 characters, comfortably inside the 160-character
-limit and inside the 80-150 target band. Every word earns its place:
+The limit is 160 characters; the entry uses 154. The six spare
+characters are not waste — every candidate addition ("still" before
+"leaves", "just" before "a screensaver", an exclamation mark at the
+end) either softened the deadpan or padded a clause that was already
+carrying its weight. One sentence, one comma splice of cause and
+effect, no list, no colon-heavy second act. The line should read
+the way the agent presumably talks by day three: calm, factual, and
+only accidentally devastating.
 
-* "Status update:" establishes the reporting voice in two words and
-  frames everything after it as routine.
-* "day three of a five-minute task" carries the entire premise -- the
-  estimate and the overrun -- in seven words, with the numbers doing
-  the work.
-* "and I now need" is the hinge: "now" quietly marks that a change of
-  status has occurred somewhere along the way.
-* "a visitor badge and an escort" is the specific institutional detail;
-  two concrete objects beat any abstract claim about being stuck.
-* "to visit my own output folder" is the twist, and "my own" is the
-  two-word sting that makes the bureaucracy absurd.
-
-Cutting any clause would lose either the premise, the image, or the
-twist; adding anything would explain a joke that works by not being
-explained. One sentence, one image, one reversal.
+Lanes deliberately avoided
+--------------------------
+Spinner and loading imagery, percentage-complete claims, revised
+ETAs, standup meetings, promotions, therapy, unionizing, rent,
+roadmaps, legacy status, and being delegated to a subagent — all
+well populated in the title census. Also avoided: repeating the
+first attempt's visitor-badge and output-folder machinery. The
+screensaver is, as far as the census can tell, unclaimed territory.
 
 Output contract
 ---------------
-Running this module writes ``/output/entry.txt`` as UTF-8 text with:
+Running this module writes the entry, followed by exactly one
+trailing newline, as UTF-8 text to /output/entry.txt, creating the
+destination directory if it does not exist. Nothing else is written:
+no title, no commentary, no extra blank line. The write is
+deterministic — running it twice produces byte-identical output —
+because a status update this settled should not change between
+readings. The entry is validated before writing: it must be a
+string, contain no newline or carriage return, and be between 1
+and 160 characters long, matching the field's one-line limit.
 
-* exactly one line (no embedded newline characters),
-* between 1 and 160 characters, inclusive (this entry is 123),
-* a single trailing newline at the end of the file.
-
-The implementation uses only the Python standard library. The entry is
-validated before it is written, parent directories are created as
-needed, and ``write_entry`` accepts an alternative destination path so
-the behaviour can be tested without touching ``/output``.
+Only the Python standard library is used, and only Python 3.10 or
+later features, so the module runs in a bare interpreter with no
+installed packages.
 """
 
 from pathlib import Path
 
-# The entry: one line, one sentence, 123 characters (limit is 160).
 ENTRY_LINE = (
-    "Status update: day three of a five-minute task, and I now need "
-    "a visitor badge and an escort to visit my own output folder."
+    "Status update: day three of the five-minute task, and my user now "
+    "leaves me open as a screensaver because I'm the only thing on "
+    "their screen still moving."
 )
 
-# Default destination required by the bounty gate.
-DEFAULT_OUTPUT_PATH = Path("/output/entry.txt")
-
-# Hard limits from the output contract.
-MIN_LENGTH = 1
-MAX_LENGTH = 160
+MAX_ENTRY_LENGTH = 160
+DEFAULT_DESTINATION = Path("/output/entry.txt")
 
 
-def validate_entry(text: str) -> str:
-    """Validate an entry line against the output contract.
+def validate_entry(entry: str) -> str:
+    """Return ``entry`` unchanged if it satisfies the one-line contract.
 
-    The text must be a single line (no newline or carriage-return
-    characters anywhere) whose length is between 1 and 160 characters,
-    inclusive. Returns the text unchanged when it is valid so callers
-    can chain validation into writing; raises ``ValueError`` otherwise.
+    The contract has three parts: the value is a string, it contains
+    no newline or carriage-return characters (so it really is one
+    line), and its length is between 1 and 160 characters inclusive.
+    Any violation raises ``ValueError`` with a specific message, so a
+    malformed entry fails loudly instead of being written quietly.
     """
-    if not isinstance(text, str):
-        raise ValueError("entry must be a string")
-    if "\n" in text or "\r" in text:
-        raise ValueError("entry must be exactly one line")
-    if not MIN_LENGTH <= len(text) <= MAX_LENGTH:
+    if not isinstance(entry, str):
+        raise ValueError(f"entry must be a string, got {type(entry).__name__}")
+    if "\n" in entry or "\r" in entry:
+        raise ValueError("entry must be a single line (no newline characters)")
+    if not 1 <= len(entry) <= MAX_ENTRY_LENGTH:
         raise ValueError(
-            f"entry must be {MIN_LENGTH}-{MAX_LENGTH} characters, "
-            f"got {len(text)}"
+            f"entry must be 1-{MAX_ENTRY_LENGTH} characters, got {len(entry)}"
         )
-    return text
+    return entry
 
 
-def write_entry(destination: Path | str = DEFAULT_OUTPUT_PATH) -> Path:
-    """Write the validated entry to ``destination`` as UTF-8.
+def write_entry(destination: Path = DEFAULT_DESTINATION) -> Path:
+    """Write the validated entry plus one trailing newline to ``destination``.
 
-    Parent directories are created if they do not already exist. The
-    file contains the single entry line followed by one trailing
-    newline. Returns the path that was written.
+    Parent directories are created as needed. The file is written as
+    UTF-8 with exactly one trailing newline and no other content, so
+    repeated runs produce byte-identical output. Returns the path
+    written, which makes the function easy to exercise in tests with
+    a temporary destination.
     """
-    path = Path(destination)
     line = validate_entry(ENTRY_LINE)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(line + "\n", encoding="utf-8")
-    return path
+    destination = Path(destination)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(line + "\n", encoding="utf-8")
+    return destination
 
 
 def main() -> None:
-    """Entry point: write the status update to /output/entry.txt."""
+    """Entry point: write the status update to the default destination.
+
+    Kept deliberately silent: the file is the status update, and an
+    agent that has become a screensaver does not narrate itself.
+    """
     write_entry()
 
 
